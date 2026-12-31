@@ -1,0 +1,51 @@
+{
+  "optimal_k": 5,
+  "elbow_k": 5,
+  "silhouette_best_k": 7,
+  "final_silhouette_score": 0.3260122298810226,
+  "pca_components_used": 3,
+  "pca_variance_retained": 0.1633530856053316,
+  "components_for_95pct_variance": 27,
+  "personas": [
+    {
+      "cluster": 0,
+      "name": "Budget Weekday Shoppers",
+      "size": 355,
+      "pct": 29.583333333333332,
+      "profile": "avg order value $631, avg qty 2.5, coupon usage 81%, weekend-order rate 3%, cancel rate 22%, return rate 14%",
+      "action": "Drive volume and frequency in this price-sensitive segment. Weekday email campaigns and lunch-hour push notifications, since this segment rarely shops on weekends."
+    },
+    {
+      "cluster": 1,
+      "name": "High-Value Weekday Shoppers",
+      "size": 241,
+      "pct": 20.083333333333332,
+      "profile": "avg order value $2001, avg qty 4.4, coupon usage 73%, weekend-order rate 4%, cancel rate 26%, return rate 11%",
+      "action": "Protect this margin-rich segment with exclusive perks and early access. Weekday email campaigns and lunch-hour push notifications, since this segment rarely shops on weekends. Also shows an elevated cancellation rate (26% vs. 20% average across segments) worth monitoring."
+    },
+    {
+      "cluster": 2,
+      "name": "Budget Weekend Shoppers",
+      "size": 199,
+      "pct": 16.583333333333332,
+      "profile": "avg order value $468, avg qty 2.1, coupon usage 78%, weekend-order rate 87%, cancel rate 14%, return rate 34%",
+      "action": "Drive volume and frequency in this price-sensitive segment. Weekend-only flash promotions and push notifications timed to their Saturday/Sunday shopping window. Also shows an elevated return rate (34% vs. 22% average across segments) worth monitoring."
+    },
+    {
+      "cluster": 3,
+      "name": "High-Value Weekend Shoppers",
+      "size": 159,
+      "pct": 13.25,
+      "profile": "avg order value $1714, avg qty 3.9, coupon usage 74%, weekend-order rate 90%, cancel rate 18%, return rate 30%",
+      "action": "Protect this margin-rich segment with exclusive perks and early access. Weekend-only flash promotions and push notifications timed to their Saturday/Sunday shopping window. Also shows an elevated return rate (30% vs. 22% average across segments) worth monitoring."
+    },
+    {
+      "cluster": 4,
+      "name": "Mid-Tier Weekday Shoppers",
+      "size": 246,
+      "pct": 20.5,
+      "profile": "avg order value $785, avg qty 2.3, coupon usage 62%, weekend-order rate 8%, cancel rate 21%, return rate 23%",
+      "action": "Nudge this segment toward the high-value tier. Weekday email campaigns and lunch-hour push notifications, since this segment rarely shops on weekends. Also shows a below-average delivered-order rate (6% vs. 19% average across segments) worth monitoring."
+    }
+  ]
+}
